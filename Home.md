@@ -6,4 +6,4 @@ The user interface has the following components:
   * Schema viewer - shows the current schema
   * Data viewer - displays the data returned from parsing the URL
   * Visualization - displays a network graph of the routes. Highlights a node when a corresponding route is activated
-  * Todo App - a sample todo app that utilizes the router to manage a task list. Routes activated while manipulating the task list are highlighted on the visualization component. Data from the todo list is saved to local storage.
+  * Todo App - a sample todo app that utilizes the router to manage a task list. Routes activated while manipulating the task list are highlighted on the visualization component. Data from the task list is saved to local storage. The data entered into the form is validated against the defined in the schema
